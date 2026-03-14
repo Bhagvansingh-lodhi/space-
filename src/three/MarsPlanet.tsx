@@ -1,7 +1,7 @@
 // src/three/MarsPlanet.tsx
 import { useRef, useMemo } from 'react'
 import { useFrame } from '@react-three/fiber'
-import { Sphere, Stars, Float, Sparkles, Ring, Trail } from '@react-three/drei'
+import { Sphere, Stars, Float, Sparkles } from '@react-three/drei'
 import * as THREE from 'three'
 
 /* ─── Crater helper ──────────────────────────────────────────── */

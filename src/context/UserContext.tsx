@@ -1,6 +1,6 @@
 // src/context/UserContext.tsx
-import React, { createContext, useContext, useState, ReactNode } from 'react'
-
+import React, { createContext, useContext, useState } from 'react'
+import type { ReactNode } from "react";
 type Role = 'engineer' | 'scientist' | 'pilot' | null
 
 interface UserContextType {
